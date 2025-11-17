@@ -1,39 +1,88 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
-
-## Getting Started
-
-First, run the development server:
-
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
-
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
-
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
-
 # mini-e-comm
 E-Store — Mini E-Commerce UI (Next.js + TypeScript)  A fully functional mock e-commerce front-end built using Next.js App Router, TypeScript, and Tailwind CSS. This project demonstrates real-world concepts like server-side rendering, client components, dynamic routing, and external API integration using FakeStoreAPI.
+
+# tech stack
+Next.js 14 (App Router)
+TypeScript
+React Server Components
+Client Components
+Tailwind CSS
+FakeStoreAPI (Public API)
+Next/Image Optimization
+CSS Modules
+
+# Folder Structure
+src/
+  app/
+    page.tsx
+    store/
+      page.tsx
+      product-details/
+        [product_id]/
+          page.tsx
+  components/
+    home/
+      HeroSection.tsx
+      Slider.tsx
+      FeaturedProduct.tsx
+      RecentlyAdded.tsx
+    ProductBox.tsx
+    Container.tsx
+  styles/
+    home/
+      Hero.module.css
+    product-details/
+      ProductDetail.module.css
+  library.ts
+
+# API USED
+GET https://fakestoreapi.com/products — All products
+
+GET https://fakestoreapi.com/products/{id} — Product details
+
+GET https://fakestoreapi.com/products/categories — List of categories
+
+# What I Learned
+Through building this project, I gained hands-on understanding of:
+
+# ✔ Routing in App Router
+
+File-based routing
+
+Nested routes
+
+Dynamic routes ([product_id])
+
+Layout inheritance
+
+# ✔ Server Components vs Client Components
+
+Server components render instantly with no JS bundle
+
+Client components fetch data after hydration
+
+Observed performance differences directly
+
+Understood SSR benefits for SEO
+
+# ✔ Data Fetching
+
+Fetching from third-party APIs on both server & client
+
+Learned about caching, no-store, and fetch behavior
+
+# ✔ Dynamic Routing With Params
+
+Accessing URL parameters inside server components
+
+Fetching the correct product using dynamic ID
+
+# ✔ External Image Optimization
+
+Used Next.js Image component
+
+Configured remote image domains in next.config.js
+
+# ✔ Path Aliases
+
+Used @/components, @/styles, and @/library to avoid complex relative imports.
