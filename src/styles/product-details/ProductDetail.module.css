@@ -1,0 +1,6 @@
+.productImage {
+  max-height: 420px;
+  border-radius: 0.5rem;
+  object-fit: cover;
+  display: block;
+}
