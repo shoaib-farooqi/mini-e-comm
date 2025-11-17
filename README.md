@@ -34,3 +34,6 @@ You can check out [the Next.js GitHub repository](https://github.com/vercel/next
 The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+
+# mini-e-comm
+E-Store — Mini E-Commerce UI (Next.js + TypeScript)  A fully functional mock e-commerce front-end built using Next.js App Router, TypeScript, and Tailwind CSS. This project demonstrates real-world concepts like server-side rendering, client components, dynamic routing, and external API integration using FakeStoreAPI.
